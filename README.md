@@ -18,10 +18,10 @@
 ## 使用要求
 
 - Go 1.21 或更高版本。
-- `github.com/go-netcore/abs v1.0.8` 或兼容版本。
+- `github.com/go-netcore/abs v1.0.9` 或兼容版本。
 - `github.com/go-netcore/core v1.0.8` 或兼容版本。
 - `github.com/go-netcore/logging v1.0.6` 或兼容版本。
-- 快速开始示例还使用 `github.com/go-netcore/http v1.0.5` 和 `github.com/go-netcore/ginject v1.0.7` 构建管线。
+- 快速开始示例还使用 `github.com/go-netcore/http v1.0.7` 和 `github.com/go-netcore/ginject v1.0.8` 构建管线。
 
 ## 安装
 

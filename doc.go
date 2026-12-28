@@ -19,7 +19,7 @@
 //
 // # Requirements
 //
-// Go 1.21 or later, github.com/go-netcore/abs v1.0.8, github.com/go-netcore/core
+// Go 1.21 or later, github.com/go-netcore/abs v1.0.9, github.com/go-netcore/core
 // v1.0.8, and github.com/go-netcore/logging v1.0.6 or compatible versions are
 // required.
 //

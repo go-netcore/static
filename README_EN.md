@@ -18,10 +18,10 @@ This module is middleware only. It does not create an HTTP server, host, or endp
 ## Requirements
 
 - Go 1.21 or later.
-- `github.com/go-netcore/abs v1.0.8` or a compatible version.
+- `github.com/go-netcore/abs v1.0.9` or a compatible version.
 - `github.com/go-netcore/core v1.0.8` or a compatible version.
 - `github.com/go-netcore/logging v1.0.6` or a compatible version.
-- The quick-start example also uses `github.com/go-netcore/http v1.0.5` and `github.com/go-netcore/ginject v1.0.7` to construct the pipeline.
+- The quick-start example also uses `github.com/go-netcore/http v1.0.7` and `github.com/go-netcore/ginject v1.0.8` to construct the pipeline.
 
 ## Installation
 

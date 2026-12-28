@@ -1,5 +1,5 @@
-github.com/go-netcore/abs v1.0.8 h1:ix3FCNgg8sHtFCqnbMSfsddYgCkBamrsrUbSQjB9mNQ=
-github.com/go-netcore/abs v1.0.8/go.mod h1:m763aXArZx1DI/6FWhZwN83EOpfCQwzUV3UoUdqwLLg=
+github.com/go-netcore/abs v1.0.9 h1:xPZWAxAZKFGZ60VZhyXtugy6sVQBEyYRM4ust5qh6Sc=
+github.com/go-netcore/abs v1.0.9/go.mod h1:m763aXArZx1DI/6FWhZwN83EOpfCQwzUV3UoUdqwLLg=
 github.com/go-netcore/core v1.0.8 h1:vqt98jsubDFfR98Ow9vKyqPwqBX+FvYYOjlopx3Ud/s=
 github.com/go-netcore/core v1.0.8/go.mod h1:3Eb7PeSKTPJ3LRe/Zt//QQ6cVlZ8qqj+xfc6SadppdE=
 github.com/go-netcore/ginject v1.0.8 h1:9h5FvGbrruaJxtF/8BqKwU7bkFKwtmaz5+tpq9nHw1Y=
